@@ -1,3 +1,1 @@
-# RNA Seq project 
-
-## Introduction
+# Introduction
