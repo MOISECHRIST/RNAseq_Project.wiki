@@ -1,1 +1,3 @@
-Welcome to the RNAseq_Project wiki!
+# RNA Seq project 
+
+## Introduction
